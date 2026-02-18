@@ -1,0 +1,16 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+*.pyo
+*.pyd
+*.env
+
+# Django
+db.sqlite3
+/staticfiles/
+media/
+
+# OS
+.DS_Store
+Thumbs.db
